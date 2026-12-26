@@ -1,0 +1,1161 @@
+{
+  "schema_version": 1,
+  "source": "https://liveonsat.com/2day.php?start_dd=04&start_mm=01&start_yyyy=2027&end_dd=04&end_mm=01&end_yyyy=2027",
+  "fetched_at_utc": "2026-12-26T16:31:23Z",
+  "schedule_date_utc": "2027-01-04",
+  "schedule_date_label": "Monday, 4th January",
+  "sport": "Football",
+  "match_count": 17,
+  "matches": [
+    {
+      "id": "2027-01-04-pyramids-v-al-mokawloon-1500z",
+      "competition": "Egyptian Premier League",
+      "home_team": "Pyramids",
+      "away_team": "Al Mokawloon",
+      "fixture": "Pyramids v Al Mokawloon",
+      "kickoff_utc": "2027-01-04T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1799074800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-smouha-v-modern-sport-1800z",
+      "competition": "Egyptian Premier League",
+      "home_team": "Smouha",
+      "away_team": "Modern Sport",
+      "fixture": "Smouha v Modern Sport",
+      "kickoff_utc": "2027-01-04T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1799085600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-zamalek-v-wadi-degla-1800z",
+      "competition": "Egyptian Premier League",
+      "home_team": "Zamalek",
+      "away_team": "Wadi Degla",
+      "fixture": "Zamalek v Wadi Degla",
+      "kickoff_utc": "2027-01-04T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1799085600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-vizela-v-leix-es-1600z",
+      "competition": "Portuguese Liga 2 - Week 16",
+      "home_team": "Vizela",
+      "away_team": "Leixões",
+      "fixture": "Vizela v Leixões",
+      "kickoff_utc": "2027-01-04T16:00:00Z",
+      "kickoff_time_utc": "16:00",
+      "kickoff_timestamp": 1799078400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sport TV+ Portugal",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.476 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "MPEG-4 Nagra"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-legan-s-v-celta-vigo-ii-1800z",
+      "competition": "Spanish La Liga 2 - Week 20",
+      "home_team": "Leganés",
+      "away_team": "Celta Vigo II",
+      "fixture": "Leganés v Celta Vigo II",
+      "kickoff_utc": "2027-01-04T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1799085600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN España ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "LaLiga Hypermotion HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.758 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.936 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.758 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "Seca"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-vis-pesaro-v-pescara-1930z",
+      "competition": "Italian Serie C Girone B - Girone B - 20",
+      "home_team": "Vis Pesaro",
+      "away_team": "Pescara",
+      "fixture": "Vis Pesaro v Pescara",
+      "kickoff_utc": "2027-01-04T19:30:00Z",
+      "kickoff_time_utc": "19:30",
+      "kickoff_timestamp": 1799091000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Go Italy [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-ostia-mare-v-perugia-1930z",
+      "competition": "Italian Serie C Girone B - Girone B - 20",
+      "home_team": "Ostia Mare",
+      "away_team": "Perugia",
+      "fixture": "Ostia Mare v Perugia",
+      "kickoff_utc": "2027-01-04T19:30:00Z",
+      "kickoff_time_utc": "19:30",
+      "kickoff_timestamp": 1799091000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Go Italy [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-casarano-v-potenza-1930z",
+      "competition": "Italian Serie C Girone C - Girone C - 20",
+      "home_team": "Casarano",
+      "away_team": "Potenza",
+      "fixture": "Casarano v Potenza",
+      "kickoff_utc": "2027-01-04T19:30:00Z",
+      "kickoff_time_utc": "19:30",
+      "kickoff_timestamp": 1799091000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Go Italy [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-barletta-v-casertana-1930z",
+      "competition": "Italian Serie C Girone C - Girone C - 20",
+      "home_team": "Barletta",
+      "away_team": "Casertana",
+      "fixture": "Barletta v Casertana",
+      "kickoff_utc": "2027-01-04T19:30:00Z",
+      "kickoff_time_utc": "19:30",
+      "kickoff_timestamp": 1799091000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Go Italy [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-scafatese-v-giugliano-1930z",
+      "competition": "Italian Serie C Girone C - Girone C - 20",
+      "home_team": "Scafatese",
+      "away_team": "Giugliano",
+      "fixture": "Scafatese v Giugliano",
+      "kickoff_utc": "2027-01-04T19:30:00Z",
+      "kickoff_time_utc": "19:30",
+      "kickoff_timestamp": 1799091000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Go Italy [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-metz-v-nancy-1945z",
+      "competition": "French Ligue 2 - Week 16",
+      "home_team": "Metz",
+      "away_team": "Nancy",
+      "fixture": "Metz v Nancy",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "kickoff_time_utc": "19:45",
+      "kickoff_timestamp": 1799091900,
+      "notes": null,
+      "channels": [
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "12.564 V",
+              "symbol_rate": "29950 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay 2 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-annecy-v-st-etienne-1945z",
+      "competition": "French Ligue 2 - Week 16",
+      "home_team": "Annecy",
+      "away_team": "St Etienne",
+      "fixture": "Annecy v St Etienne",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "kickoff_time_utc": "19:45",
+      "kickoff_timestamp": 1799091900,
+      "notes": null,
+      "channels": [
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "12.564 V",
+              "symbol_rate": "29950 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay 1 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-reims-v-laval-1945z",
+      "competition": "French Ligue 2 - Week 16",
+      "home_team": "Reims",
+      "away_team": "Laval",
+      "fixture": "Reims v Laval",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "kickoff_time_utc": "19:45",
+      "kickoff_timestamp": 1799091900,
+      "notes": null,
+      "channels": [
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 3 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "12.564 V",
+              "symbol_rate": "29950 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-real-betis-v-alav-s-2000z",
+      "competition": "Spanish La Liga (Primera) - Week 18",
+      "home_team": "Real Betis",
+      "away_team": "Alavés",
+      "fixture": "Real Betis v Alavés",
+      "kickoff_utc": "2027-01-04T20:00:00Z",
+      "kickoff_time_utc": "20:00",
+      "kickoff_timestamp": 1799092800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Canal+ Sport 6 Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.449 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "DAZN Belgium ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-BE/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN España ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Italia ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Japan ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Portugal ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Disney+ Danmark ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Disney+ France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Disney+ Suomi ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Disney+ Sverige ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ESPN+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Fast Sports [online] ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://fasttv.am/live-sports?sport_type=football",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "LaLiga TV Bar HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.876 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.818 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Premier Sports 1 Ireland HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.188 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Premier Sports 1 UK HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.686 V",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Premier Sports GB Player HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.premiersports.com/fr/live-now-on-demand",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "S Sport+ Streaming",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Spíler 2 TV Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.727 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.727 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.727 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.785 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.727 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "11.258 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "10.806 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "MPEG-4 Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport LaLiga HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.554 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.594 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.594 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 36",
+              "frequency": "11.808 H",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 3A HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "36.1°e",
+              "satellite": "Express AMU1",
+              "frequency": "12.169 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Premium (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://tv2play.hu/musorok?mufajok=sport&rendezes=nepszeruseg",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-eldense-v-ceuta-2000z",
+      "competition": "Spanish La Liga 2 - Week 20",
+      "home_team": "Eldense",
+      "away_team": "Ceuta",
+      "fixture": "Eldense v Ceuta",
+      "kickoff_utc": "2027-01-04T20:00:00Z",
+      "kickoff_time_utc": "20:00",
+      "kickoff_timestamp": 1799092800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN España ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "LaLiga Hypermotion HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.758 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.936 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "10.758 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "Seca"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-estoril-v-mar-timo-2015z",
+      "competition": "Portuguese Liga 1 - Week 11",
+      "home_team": "Estoril",
+      "away_team": "Marítimo",
+      "fixture": "Estoril v Marítimo",
+      "kickoff_utc": "2027-01-04T20:15:00Z",
+      "kickoff_time_utc": "20:15",
+      "kickoff_timestamp": 1799093700,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sport TV1 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-fafe-v-paredes-2030z",
+      "competition": "Portuguese Liga 3 - Week 14",
+      "home_team": "Fafe",
+      "away_team": "Paredes",
+      "fixture": "Fafe v Paredes",
+      "kickoff_utc": "2027-01-04T20:30:00Z",
+      "kickoff_time_utc": "20:30",
+      "kickoff_timestamp": 1799094600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Canal 11 [online] (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.canal11.pt/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

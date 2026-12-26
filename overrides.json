@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "extra_channels": [],
+  "channel_freq_overrides": [],
+  "hidden_channels": [],
+  "hidden_competitions": [],
+  "hidden_teams": [],
+  "hidden_match_ids": [],
+  "club_badge_overrides": [
+    {
+      "slug": "1461_trabzon",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/1461_Trabzon_team_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "accrington_stanley",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Accrington_Stanley_F.C._logo.svg/330px-Accrington_Stanley_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "adelaide_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Adelaide_United_Football_Club_logo.svg/330px-Adelaide_United_Football_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ael_larissa",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Athlitiki_Enosi_Larissa_F.C._logo.svg/330px-Athlitiki_Enosi_Larissa_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "airbus_uk",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Airbus_UK_Broughton_F.C._logo.svg/330px-Airbus_UK_Broughton_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "airdrieonians",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5e/Airdrieonians_FC_crest.svg/330px-Airdrieonians_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ajman",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Ajman_Club_logo.svg/330px-Ajman_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "al_dhafra",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/64/Al_Dhafra_FC_logo.svg/330px-Al_Dhafra_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "al_hazem",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/Al-Hazem_FC_Logo.svg/330px-Al-Hazem_FC_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "al_wahda",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/Al_Wahda_FC_logo.svg/330px-Al_Wahda_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "aldershot",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Aldershot_Town_FC_crest.svg/330px-Aldershot_Town_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "alloa_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3d/Alloa_Athletic_FC_crest.svg/330px-Alloa_Athletic_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "altrincham",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Altrincham_FC_crest.svg/330px-Altrincham_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "alverca",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/F.C._Alverca_logo.svg/330px-F.C._Alverca_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "amarante",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1a/Amarante_F.C._logo.svg/330px-Amarante_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ammanford",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/48/Ammanford_A.F.C._logo.svg/330px-Ammanford_A.F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "annan_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Annan_Athletic_F.C._Logo.svg/330px-Annan_Athletic_F.C._Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "antalyaspor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/83/Antalyaspor_logo.svg/330px-Antalyaspor_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "arbroath",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/Arbroath_FC_crest.svg/330px-Arbroath_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "aris_thessaloniki",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e4/Aris_Thessaloniki_F.C._logo.svg/330px-Aris_Thessaloniki_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ashdod",
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/57/Hapoel_Ashdod_F.C._logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "asteras_tripolis",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Asteras_Tripolis_FC_logo.svg/330px-Asteras_Tripolis_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "auckland",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Auckland_FC_logo.svg/330px-Auckland_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "avellino",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/86/US_Avellino.svg/330px-US_Avellino.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ayr_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Ayr_United_FC_crest.svg/330px-Ayr_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "balikesirspor",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/25/Balikesirspor_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "ballymena_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Ballymena_United_F.C._logo.svg/330px-Ballymena_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bandirmaspor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e3/Band%C4%B1rmaspor_logo.svg/330px-Band%C4%B1rmaspor_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bangor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/Bangor_FC_logo.svg/330px-Bangor_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "barnsley",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Barnsley_FC.svg/330px-Barnsley_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "barrow",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Barrow_AFC_logo.svg/330px-Barrow_AFC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "barry_town_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fa/Barry_Town_United_F.C._logo.svg/330px-Barry_Town_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "beitar_jerusalem",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Beitar_Jerusalem_F.C._logo.svg/330px-Beitar_Jerusalem_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "besa_kavaje",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Besa_Kavaj%C3%AB_Club_Logo.svg/330px-Besa_Kavaj%C3%AB_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "beselidhja",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/KB_Bes%C3%ABlidhja.svg/330px-KB_Bes%C3%ABlidhja.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "beveren",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9b/SK_Beveren_logo.svg/330px-SK_Beveren_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bnei_sakhnin",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Bnei_Sakhnin_FC.svg/330px-Bnei_Sakhnin_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bolton_wanderers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Bolton_Wanderers_FC_logo.svg/330px-Bolton_Wanderers_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "boreham_wood",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Boreham_Wood_FC_logo.svg/330px-Boreham_Wood_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "boston_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/53/Boston_United_FC_logo.svg/330px-Boston_United_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "brackley_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Brackley_Town_F.C._logo.svg/330px-Brackley_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bradford_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Bradford_City_AFC_crest.svg/330px-Bradford_City_AFC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "brighton_h_a",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d0/Brighton_and_Hove_Albion_FC_crest.svg/330px-Brighton_and_Hove_Albion_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "brisbane_roar",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Brisbane_Roar_FC_logo.svg/330px-Brisbane_Roar_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bristol_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/Bristol_City_crest.svg/330px-Bristol_City_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bristol_rovers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/Bristol_Rovers_F.C._logo.svg/330px-Bristol_Rovers_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bromley",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/35/Bromley_FC_crest.svg/330px-Bromley_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "burreli",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Burreli_Club_Logo.svg/330px-Burreli_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "burton_albion",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/Burton_Albion_FC_crest.svg/330px-Burton_Albion_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "bylis",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Bylis_Club_Logo.svg/330px-Bylis_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "caernarfon_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Caernarfon_Town_F.C._logoo.svg/330px-Caernarfon_Town_F.C._logoo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cambrian_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f0/Cambrian_United_F.C._logo.svg/330px-Cambrian_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cambridge_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cambridge_United_FC_crest.png/330px-Cambridge_United_FC_crest.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "canberra_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/Canberra_United_FC_logo.svg/330px-Canberra_United_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cardiff_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Cardiff_City_crest.svg/330px-Cardiff_City_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cardiff_met",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/50/Cardiff_Met_F.C._logo.svg/330px-Cardiff_Met_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "carlisle_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6c/Carlisle_United_FC_crest.svg/330px-Carlisle_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "carrick_rangers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f0/Carrick_Rangers_F.C._logo.svg/330px-Carrick_Rangers_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "central_coast_mariners",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Central_Coast_Mariners_Football_Club_logo.svg/330px-Central_Coast_Mariners_Football_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cercle_brugge",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7c/Cercle_Brugge_KSV_logo.svg/330px-Cercle_Brugge_KSV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "charleroi",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/Royal_Charleroi_Sporting_Club_logo.svg/330px-Royal_Charleroi_Sporting_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "charlton_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/Charlton_Athletic_FC_crest.svg/330px-Charlton_Athletic_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cheltenham",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Cheltenham_Town_F.C._logo.svg/330px-Cheltenham_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "chester",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Chester_City_FC.svg/330px-Chester_City_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "chesterfield",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/94/Chesterfield_FC_crest.svg/330px-Chesterfield_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "chorley",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/72/Chorley_FC_crest.svg/330px-Chorley_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "cliftonville",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9b/Cliftonville_F.C._logo.svg/330px-Cliftonville_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "clyde",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d1/Clyde_FC_crest.svg/330px-Clyde_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "colchester_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Colchester_United_FC_crest.svg/330px-Colchester_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "coleraine",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Coleraine_F.C._logo.svg/330px-Coleraine_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "colwyn_bay",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Colwyn_Bay_F.C._logo.svg/330px-Colwyn_Bay_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "connah_s_quay",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Connahs_Quay_Nomads_FC_logo.svg/330px-Connahs_Quay_Nomads_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "corum",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/%C3%87orum_F.K._crest.svg/330px-%C3%87orum_F.K._crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "crawley_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/Crawley_Town_FC_crest.svg/330px-Crawley_Town_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "crewe_alexandra",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9d/Crewe_Alexandra.svg/330px-Crewe_Alexandra.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "crusaders",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e2/Crusaders_F.C._logo.svg/330px-Crusaders_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dagenham_redbridge",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/Dagenham_and_Redbridge_FC_crest.svg/330px-Dagenham_and_Redbridge_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "darlington",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ad/Darlington_FC_crest.svg/330px-Darlington_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "derby_county",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Derby_County_crest.svg/330px-Derby_County_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dinamo_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a3/Dinamo_Tirana_Club_Logo.svg/330px-Dinamo_Tirana_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "doncaster_rovers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c5/Doncaster_Rovers_F.C._logo.svg/330px-Doncaster_Rovers_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dorking_wanderers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Dorking_Wanderers_FC_crest.svg/330px-Dorking_Wanderers_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dumbarton",
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Dumbarton_FC_logo_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "dundee",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Dundee_FC_2025_Crest.svg/330px-Dundee_FC_2025_Crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dundee_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bf/Dundee_United_FC_crest.svg/330px-Dundee_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dunfermline_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/16/Dunfermline_Athletic_FC_crest.svg/330px-Dunfermline_Athletic_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "dungannon_swifts",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Dungannon_Swifts_F.C._logo.svg/330px-Dungannon_Swifts_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "east_fife",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/65/East_Fife_FC_logo.svg/330px-East_Fife_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "eastleigh",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/Eastleigh_FC_crest.svg/330px-Eastleigh_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ebbsfleet_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Ebbsfleet_United_F.C._logo.svg/330px-Ebbsfleet_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "edinburgh_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1e/Edinburgh_City_F.C._logo.svg/330px-Edinburgh_City_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "egnatia",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a5/Egnatia_Club_Logo.svg/330px-Egnatia_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "elbasani",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/Elbasani_Club_Logo.svg/330px-Elbasani_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "elgin_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Elgin_City_FC_crest.svg/330px-Elgin_City_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "erzurumspor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Erzurumspor_F.K._logo.svg/330px-Erzurumspor_F.K._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "eskisehirspor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Eski%C5%9Fehirspor_logo.svg/330px-Eski%C5%9Fehirspor_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "exeter_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Exeter_City_FC.svg/330px-Exeter_City_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "falkirk",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5d/Falkirk_FC_logo.svg/330px-Falkirk_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "fatih_karagumruk",
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Fatih_Karag%C3%BCmr%C3%BCk_S.K..png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "feirense",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/C.D._Feirense_logo.svg/330px-C.D._Feirense_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "felgueiras",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/F.C._Felgueiras_%282006%29_logo.svg/330px-F.C._Felgueiras_%282006%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "flamurtari",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c6/Flamurtari_Vlor%C3%AB_Club_Logo.svg/330px-Flamurtari_Vlor%C3%AB_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "fleetwood_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ed/Fleetwood_Town_F.C._logo.svg/330px-Fleetwood_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "flint_town_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/49/Flint_Town_United_F.C._logo.svg/330px-Flint_Town_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "forest_green_rovers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Forest_Green_Rovers_crest.svg/330px-Forest_Green_Rovers_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "forfar_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8c/Forfar_Athletic_FC_logo.svg/330px-Forfar_Athletic_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "fylde",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/AFC_Fylde_%282014%29.svg/330px-AFC_Fylde_%282014%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "gateshead",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/Gateshead_FC.svg/330px-Gateshead_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "genclerbirligi",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/Gen%C3%A7lerbirli%C4%9Fi_S.K._crest.svg/330px-Gen%C3%A7lerbirli%C4%9Fi_S.K._crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "gillingham",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5e/FC_Gillingham_Logo.svg/330px-FC_Gillingham_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "glentoran",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/89/Glentoran_F.C._logo.svg/330px-Glentoran_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "globe_soccer_awards",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Globe_Soccer_Awards.jpg/330px-Globe_Soccer_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "greenock_morton",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/Greenock_Morton_FC_logo.svg/330px-Greenock_Morton_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "grimsby_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/Grimsby_Town_F.C._logo.svg/330px-Grimsby_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "halifax_town",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/da/HalifaxTownAFC.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "hamilton_academical",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3f/Hamilton_Academical_FC_crest.svg/330px-Hamilton_Academical_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hapoel_be_er_sheva",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Logo-hapoel-positive.svg/330px-Logo-hapoel-positive.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hapoel_haifa",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/Hapoel_Haifa_F.C.svg/330px-Hapoel_Haifa_F.C.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hapoel_jerusalem",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/84/Hapoel_Jerusalem_F.C._logo.svg/330px-Hapoel_Jerusalem_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hapoel_kfar_saba",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a9/Hapoel_kfar-saba_fc.svg/330px-Hapoel_kfar-saba_fc.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hapoel_ra_anana",
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/HapoelRaanana.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "hapoel_tel_aviv",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/Hapoel_Tel_Aviv_F.C._logo.svg/330px-Hapoel_Tel_Aviv_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "harrogate_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/Harrogate_Town_AFC.svg/330px-Harrogate_Town_AFC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hartlepool_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Hartlepool_United_FC_crest.svg/330px-Hartlepool_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "haverfordwest",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/70/Haverfordwest_County_A.F.C._logo.svg/330px-Haverfordwest_County_A.F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "holywell_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b7/Holywell_Town_F.C._logo.svg/330px-Holywell_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "hornchurch",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/78/Hornchurch_FC_logo.svg/330px-Hornchurch_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "horsham",
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/77/Horsham_fnc_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "huddersfield_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Huddersfield_Town_AFC_crest.svg/330px-Huddersfield_Town_AFC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "inverness_ct",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Inverness_Caledonian_Thistle.svg/330px-Inverness_Caledonian_Thistle.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "juve_stabia",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/SS_Juve_Stabia_crest.svg/330px-SS_Juve_Stabia_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kafr_qasim",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/Fc-kafr-qasim.svg/330px-Fc-kafr-qasim.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kalamata",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d7/Kalamata_F.C._logo.svg/330px-Kalamata_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kastrioti",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e2/Kastrioti_Club_Logo.svg/330px-Kastrioti_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "keciorengucu",
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Ankara_Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC_S.K._logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "kelty_hearts",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Kelty_Hearts_FC_crest.svg/330px-Kelty_Hearts_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kf_tirana",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0e/Tirana_Club_Logo.svg/330px-Tirana_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kidderminster",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Kidderminster_Harriers_FC_crest.svg/330px-Kidderminster_Harriers_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kifisia",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e2/A.E._Kifisia_F.C._logo.svg/330px-A.E._Kifisia_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kilmarnock",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Kilmarnock_FC_crest.svg/330px-Kilmarnock_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kocaelispor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8e/Kocaelispor_logo.svg/330px-Kocaelispor_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "korabi_peshkopi",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/Korabi_Club_Logo.svg/330px-Korabi_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kortrijk",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/KV_Kortrijk_logo_2016.svg/330px-KV_Kortrijk_logo_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "kukesi",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2c/Kuk%C3%ABsi_Club_Logo.svg/330px-Kuk%C3%ABsi_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "laci",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/78/La%C3%A7i_Club_Logo.svg/330px-La%C3%A7i_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "larne",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Larne_FC_crest.svg/330px-Larne_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "leicester_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Leicester_City_crest.svg/330px-Leicester_City_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "leuven",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/OH_LEUVEN.png/330px-OH_LEUVEN.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "librazhd",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Librazhd%2C_Albania_2018_01.jpg/330px-Librazhd%2C_Albania_2018_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "limavady_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Limavady_United_F.C_logo.svg/330px-Limavady_United_F.C_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "lincoln_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/39/Lincoln_City_FC_2024_crest.svg/330px-Lincoln_City_FC_2024_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "linfield",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f0/Linfield_F.C._logo.svg/330px-Linfield_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "livingston",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/79/Livingston_FC_crest.svg/330px-Livingston_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "llandudno",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/Llandudno_F.C._logo.svg/330px-Llandudno_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "llansawel",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/26/Briton_Ferry_Llansawel_A.F.C._logo.svg/330px-Briton_Ferry_Llansawel_A.F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "lusitania_lourosa",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/Lusit%C3%A2nia_F.C._logo.svg/330px-Lusit%C3%A2nia_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "macarthur",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Macarthur_Football_Club_logo.svg/330px-Macarthur_Football_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "maccabi_haifa",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Maccabi_Haifa_F.C._logo.svg/330px-Maccabi_Haifa_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "maccabi_netanya",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Maccabi_Netanya_F.C._logo.svg/330px-Maccabi_Netanya_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "maccabi_petah_tikva",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Maccabi_Petah_Tikva_F.C._logo.svg/330px-Maccabi_Petah_Tikva_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "maccabi_tel_aviv",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Maccabi_Tel_Aviv_F.C._logo.svg/330px-Maccabi_Tel_Aviv_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "maidstone_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b8/Maidstone_United_FC_crest.svg/330px-Maidstone_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "merthyr_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Merthyr_Town_FC_crest.svg/330px-Merthyr_Town_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "milton_keynes_dons",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e5/Milton_Keynes_Dons_FC_2025_crest.svg/330px-Milton_Keynes_Dons_FC_2025_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "montrose",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/22/Montrose_FC_crest.svg/330px-Montrose_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "morecambe",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/Morecambe_FC_crest.svg/330px-Morecambe_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "motherwell",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Motherwell_FC_crest.svg/330px-Motherwell_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "newcastle_jets",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d5/Newcastle_United_Jets_Logo.svg/330px-Newcastle_United_Jets_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "newport_county",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/44/Newport_County_AFC_crest.svg/330px-Newport_County_AFC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "niki_volou",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Niki_Volos_F.C.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "northampton_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Northampton_Town_F.C._logo.svg/330px-Northampton_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ofi_crete",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f8/OFI_Crete_F.C._logo.svg/330px-OFI_Crete_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "oldham_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a2/Oldham_Athletic_AFC_%28emblem%29.svg/330px-Oldham_Athletic_AFC_%28emblem%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "oriku",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/Oriku_Club_Logo.svg/330px-Oriku_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "oxford_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3e/Oxford_United_FC_logo.svg/330px-Oxford_United_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "partick_thistle",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/Partick_Thistle_FC_logo.svg/330px-Partick_Thistle_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "penafiel",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/F.C._Penafiel_logo.svg/330px-F.C._Penafiel_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "perth_glory",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Perth_Glory_FC_logo.svg/330px-Perth_Glory_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "peterborough_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Peterborough_United_FC_crest.svg/330px-Peterborough_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "plymouth_argyle",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a8/Plymouth_Argyle_F.C._logo.svg/330px-Plymouth_Argyle_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "pogradeci",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d1/Pogradeci_Club_Logo.svg/330px-Pogradeci_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "port_vale",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5f/Port_Vale_logo.svg/330px-Port_Vale_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "portadown",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e2/Portadown_F.C._logo.svg/330px-Portadown_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "portimonense",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Portimonense_Sporting_Clube_logo.svg/330px-Portimonense_Sporting_Clube_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "portsmouth",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Portsmouth_FC_logo.svg/330px-Portsmouth_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "preston_n_e",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Preston_North_End_FC.svg/330px-Preston_North_End_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "queen_s_park",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a3/Queens_Park_Crest.svg/330px-Queens_Park_Crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "raal_la_louviere",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/RAAL_La_Louvi%C3%A8re_logo.svg/330px-RAAL_La_Louvi%C3%A8re_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "raith_rovers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/Raith_Rovers_FC_crest.svg/330px-Raith_Rovers_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "reading",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/Reading_FC.svg/330px-Reading_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "rochdale",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bb/Rochdale_AFC_crest.svg/330px-Rochdale_AFC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "ross_county",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Ross_County_FC_crest.svg/330px-Ross_County_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "rotherham_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Rotherham_United_F.C._svg.svg/330px-Rotherham_United_F.C._svg.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "salford_city",
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Salford_City_Crest_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "scarborough_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Scarborough_Athletic_FC_crest.svg/330px-Scarborough_Athletic_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "scunthorpe_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/Scunthorpe_United_FC_crest.svg/330px-Scunthorpe_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "sebatspor",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Sebat_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "sheffield_wednesday",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b8/Sheffield_Wednesday_FC_2026_crest.svg/330px-Sheffield_Wednesday_FC_2026_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "shrewsbury_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1b/Shrewsbury_Town_F.C._logo.svg/330px-Shrewsbury_Town_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "sivasspor",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/Sivasspor_logo.svg/330px-Sivasspor_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "skenderbeu",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6a/Sk%C3%ABnderbeu_Kor%C3%A7%C3%AB_Logo.svg/330px-Sk%C3%ABnderbeu_Kor%C3%A7%C3%AB_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "solihull_moors",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9b/Solihull_Moors_FC_crest.svg/330px-Solihull_Moors_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "southend_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/79/Southend_United.svg/330px-Southend_United.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "southport",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/35/Southport_FC_crest.svg/330px-Southport_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "spartans",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/31/The_Spartans_F.C._logo.svg/330px-The_Spartans_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "st_johnstone",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/St_Johnstone_FC_crest.svg/330px-St_Johnstone_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "st_mirren",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/27/St_Mirren_FC_crest.svg/330px-St_Mirren_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "stenhousemuir",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/Stenhousemuir_FC_crest.svg/330px-Stenhousemuir_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "stevenage",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/49/Stevenage_FC_crest.svg/330px-Stevenage_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "stirling_albion",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Stirling_Albion_FC_crest.svg/330px-Stirling_Albion_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "stockport_county",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Stockport_County_FC_logo_2020.svg/330px-Stockport_County_FC_logo_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "stranraer",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/Stranraer_FC_crest.svg/330px-Stranraer_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "sutton_united",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/Sutton_United_FC_crest.svg/330px-Sutton_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "swansea_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/Swansea_City_AFC_logo.svg/330px-Swansea_City_AFC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "swindon_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a3/Swindon_Town_FC.svg/330px-Swindon_Town_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "tamworth",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/Tamworth_FC.svg/330px-Tamworth_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "teuta",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/Teuta_Club_Logo.svg/330px-Teuta_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "the_new_saints",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/The_New_Saints_FC_logo.svg/330px-The_New_Saints_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "tondela",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/C.D._Tondela_logo.svg/330px-C.D._Tondela_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "tranmere_rovers",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/Tranmere_Rovers_FC_crest.svg/330px-Tranmere_Rovers_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "trefelin",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a6/Trefelin_B.G.C._logo.svg/330px-Trefelin_B.G.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "truro_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Truro_City_FC_crest.svg/330px-Truro_City_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "uniao_leiria",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e5/U.D._Leiria_logo.svg/330px-U.D._Leiria_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "union_st_gilloise",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/Royale_Union_Saint-Gilloise_logo.svg/330px-Royale_Union_Saint-Gilloise_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "vllaznia_shkoder",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/Vllaznia_Shkod%C3%ABr_Club_Logo.svg/330px-Vllaznia_Shkod%C3%ABr_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "vora",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Vora_Football_Club_Logo.svg/330px-Vora_Football_Club_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "walsall",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/Walsall_FC.svg/330px-Walsall_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "wealdstone",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/Wealdstone_FC_crest.svg/330px-Wealdstone_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "wellington_phoenix",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/Wellington_Phoenix_FC_logo.svg/330px-Wellington_Phoenix_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "westerlo",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0b/KVC_Westerlo_logo.svg/330px-KVC_Westerlo_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "western_sydney",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6c/Western_Sydney_Wanderers_Football_Club_logo.svg/330px-Western_Sydney_Wanderers_Football_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "weston_super_mare",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Weston-super-Mare_AFC_logo.svg/330px-Weston-super-Mare_AFC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "wigan_athletic",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Wigan_Athletic.svg/330px-Wigan_Athletic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "wimbledon",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1b/AFC_Wimbledon_%282020%29_logo.svg/330px-AFC_Wimbledon_%282020%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "woking",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/Woking_FC_logo.svg/330px-Woking_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "worthing",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Worthing_FC_crest.svg/330px-Worthing_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "yeovil_town",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/Yeovil_Town_FC_crest.svg/330px-Yeovil_Town_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "slug": "york_city",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/York_City_FC.svg/330px-York_City_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ]
+}

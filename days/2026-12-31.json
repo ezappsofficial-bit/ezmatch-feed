@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "source": "https://liveonsat.com/2day.php?start_dd=31&start_mm=12&start_yyyy=2026&end_dd=31&end_mm=12&end_yyyy=2026",
+  "fetched_at_utc": "2026-12-26T16:31:07Z",
+  "schedule_date_utc": "2026-12-31",
+  "schedule_date_label": "Thursday, 31st December",
+  "sport": "Football",
+  "match_count": 15,
+  "matches": [
+    {
+      "id": "2026-12-31-central-coast-mariners-v-melbourne-city-0550z",
+      "competition": "Australian W-League - Week 10",
+      "home_team": "Central Coast Mariners",
+      "away_team": "Melbourne City",
+      "fixture": "Central Coast Mariners v Melbourne City",
+      "kickoff_utc": "2026-12-31T05:50:00Z",
+      "kickoff_time_utc": "05:50",
+      "kickoff_timestamp": 1798696200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 3 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-felgueiras-v-estrela-amadora-1100z",
+      "competition": "Portuguese Cup (Taça de Portugal) - Round of 16",
+      "home_team": "Felgueiras",
+      "away_team": "Estrela Amadora",
+      "fixture": "Felgueiras v Estrela Amadora",
+      "kickoff_utc": "2026-12-31T11:00:00Z",
+      "kickoff_time_utc": "11:00",
+      "kickoff_timestamp": 1798714800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Canal 11 [online] (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.canal11.pt/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Canal 11 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.437 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-the-new-saints-v-holywell-town-1230z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "The New Saints",
+      "away_team": "Holywell Town",
+      "fixture": "The New Saints v Holywell Town",
+      "kickoff_utc": "2026-12-31T12:30:00Z",
+      "kickoff_time_utc": "12:30",
+      "kickoff_timestamp": 1798720200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-airbus-uk-v-connah-s-quay-1230z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Airbus UK",
+      "away_team": "Connah's Quay",
+      "fixture": "Airbus UK v Connah's Quay",
+      "kickoff_utc": "2026-12-31T12:30:00Z",
+      "kickoff_time_utc": "12:30",
+      "kickoff_timestamp": 1798720200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-cardiff-met-v-barry-town-united-1230z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Cardiff Met",
+      "away_team": "Barry Town United",
+      "fixture": "Cardiff Met v Barry Town United",
+      "kickoff_utc": "2026-12-31T12:30:00Z",
+      "kickoff_time_utc": "12:30",
+      "kickoff_timestamp": 1798720200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "BBC iPlayer (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.bbc.co.uk/iplayer",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "BBC iPlayer 4K (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.bbc.co.uk/iplayer",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "BBC Sport Website (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.bbc.com/sport/live-guide",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-al-ettifaq-v-al-fayha-1310z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "Al Ettifaq",
+      "away_team": "Al Fayha",
+      "fixture": "Al Ettifaq v Al Fayha",
+      "kickoff_utc": "2026-12-31T13:10:00Z",
+      "kickoff_time_utc": "13:10",
+      "kickoff_timestamp": 1798722600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-ammanford-v-trefelin-1430z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Ammanford",
+      "away_team": "Trefelin",
+      "fixture": "Ammanford v Trefelin",
+      "kickoff_utc": "2026-12-31T14:30:00Z",
+      "kickoff_time_utc": "14:30",
+      "kickoff_timestamp": 1798727400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-al-kholood-v-al-hazem-1510z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "Al Kholood",
+      "away_team": "Al Hazem",
+      "fixture": "Al Kholood v Al Hazem",
+      "kickoff_utc": "2026-12-31T15:10:00Z",
+      "kickoff_time_utc": "15:10",
+      "kickoff_timestamp": 1798729800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-al-ittihad-v-al-taawoun-1700z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "Al Ittihad",
+      "away_team": "Al Taawoun",
+      "fixture": "Al Ittihad v Al Taawoun",
+      "kickoff_utc": "2026-12-31T17:00:00Z",
+      "kickoff_time_utc": "17:00",
+      "kickoff_timestamp": 1798736400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "OneFootball [app] ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://onefootball.com/en/matches",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sport TV1 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Spíler 1 TV Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "10.722 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "MPEG-4 Conax"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "11.389 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Premium (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://tv2play.hu/musorok?mufajok=sport&rendezes=nepszeruseg",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-pyramids-v-national-bank-of-egypt-1300z",
+      "competition": "Egypt Cup",
+      "home_team": "Pyramids",
+      "away_team": "National Bank of Egypt",
+      "fixture": "Pyramids v National Bank of Egypt",
+      "kickoff_utc": "2026-12-31T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798722000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "On Sport MAX",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-zamalek-v-enppi-1300z",
+      "competition": "Egypt Cup",
+      "home_team": "Zamalek",
+      "away_team": "ENPPI",
+      "fixture": "Zamalek v ENPPI",
+      "kickoff_utc": "2026-12-31T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798722000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-t-e8957bd5-v-t-1e7d807f-1600z",
+      "competition": "Iraq Stars League",
+      "home_team": "نفط ميسان",
+      "away_team": "كربلاء",
+      "fixture": "نفط ميسان v كربلاء",
+      "kickoff_utc": "2026-12-31T16:00:00Z",
+      "kickoff_time_utc": "16:00",
+      "kickoff_timestamp": 1798732800,
+      "notes": null,
+      "channels": []
+    },
+    {
+      "id": "2026-12-31-t-7bf0b8da-v-t-85b01dcf-1400z",
+      "competition": "Iraq Stars League",
+      "home_team": "دهوك",
+      "away_team": "الكهرباء",
+      "fixture": "دهوك v الكهرباء",
+      "kickoff_utc": "2026-12-31T14:00:00Z",
+      "kickoff_time_utc": "14:00",
+      "kickoff_timestamp": 1798725600,
+      "notes": null,
+      "channels": []
+    },
+    {
+      "id": "2026-12-31-t-d5c0e4bf-v-t-761d6550-1330z",
+      "competition": "Iraq Stars League",
+      "home_team": "الغراف",
+      "away_team": "الكرمة",
+      "fixture": "الغراف v الكرمة",
+      "kickoff_utc": "2026-12-31T13:30:00Z",
+      "kickoff_time_utc": "13:30",
+      "kickoff_timestamp": 1798723800,
+      "notes": null,
+      "channels": []
+    },
+    {
+      "id": "2026-12-31-t-5feac310-v-t-7484d837-1115z",
+      "competition": "Iraq Stars League",
+      "home_team": "الكرخ",
+      "away_team": "زاخو",
+      "fixture": "الكرخ v زاخو",
+      "kickoff_utc": "2026-12-31T11:15:00Z",
+      "kickoff_time_utc": "11:15",
+      "kickoff_timestamp": 1798715700,
+      "notes": null,
+      "channels": []
+    }
+  ]
+}

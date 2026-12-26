@@ -1,0 +1,1905 @@
+{
+  "schema_version": 1,
+  "source": "https://liveonsat.com/2day.php?start_dd=28&start_mm=12&start_yyyy=2026&end_dd=28&end_mm=12&end_yyyy=2026",
+  "fetched_at_utc": "2026-12-26T16:31:02Z",
+  "schedule_date_utc": "2026-12-28",
+  "schedule_date_label": "Monday, 28th December",
+  "sport": "Football",
+  "match_count": 23,
+  "matches": [
+    {
+      "id": "2026-12-28-el-gouna-v-ghazl-el-mahalla-1500z",
+      "competition": "Egyptian Premier League",
+      "home_team": "El Gouna",
+      "away_team": "Ghazl El Mahalla",
+      "fixture": "El Gouna v Ghazl El Mahalla",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport PLUS",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-al-mokawloon-v-abu-qir-semad-1500z",
+      "competition": "Egyptian Premier League",
+      "home_team": "Al Mokawloon",
+      "away_team": "Abou Qir Semad",
+      "fixture": "Al Mokawloon v Abou Qir Semad",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-al-ahly-v-al-ittihad-1800z",
+      "competition": "Egyptian Premier League",
+      "home_team": "Al Ahly",
+      "away_team": "Al Ittihad Alexandria",
+      "fixture": "Al Ahly v Al Ittihad Alexandria",
+      "kickoff_utc": "2026-12-28T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1798480800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-el-qanah-v-petrojet-1800z",
+      "competition": "Egyptian Premier League",
+      "home_team": "El Qanah",
+      "away_team": "Petrojet",
+      "fixture": "El Qanah v Petrojet",
+      "kickoff_utc": "2026-12-28T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1798480800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport PLUS",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-western-sydney-v-canberra-united-0600z",
+      "competition": "Australian W-League - Week 9",
+      "home_team": "Western Sydney",
+      "away_team": "Canberra United",
+      "fixture": "Western Sydney v Canberra United",
+      "kickoff_utc": "2026-12-28T06:00:00Z",
+      "kickoff_time_utc": "06:00",
+      "kickoff_timestamp": 1798437600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 3 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.597 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-sydney-fc-v-macarthur-fc-0800z",
+      "competition": "Australian A League - Week 10",
+      "home_team": "Sydney FC",
+      "away_team": "Macarthur FC",
+      "fixture": "Sydney FC v Macarthur FC",
+      "kickoff_utc": "2026-12-28T08:00:00Z",
+      "kickoff_time_utc": "08:00",
+      "kickoff_timestamp": 1798444800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 2 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sportdigital FUSSBALL HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-merthyr-town-v-brackley-town-1500z",
+      "competition": "English National League North - National League North - 24",
+      "home_team": "Merthyr Town",
+      "away_team": "Brackley Town",
+      "fixture": "Merthyr Town v Brackley Town",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Worldwide ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-southport-v-chester-1500z",
+      "competition": "English National League North - National League North - 24",
+      "home_team": "Southport",
+      "away_team": "Chester",
+      "fixture": "Southport v Chester",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Worldwide ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-weston-super-mare-v-truro-city-1500z",
+      "competition": "English National League South - National League South - 24",
+      "home_team": "Weston-super-Mare",
+      "away_team": "Truro City",
+      "fixture": "Weston-super-Mare v Truro City",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Worldwide ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fylde-v-gateshead-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Fylde",
+      "away_team": "Gateshead",
+      "fixture": "Fylde v Gateshead",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-altrincham-v-barrow-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Altrincham",
+      "away_team": "Barrow",
+      "fixture": "Altrincham v Barrow",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-carlisle-united-v-hartlepool-united-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Carlisle United",
+      "away_team": "Hartlepool United",
+      "fixture": "Carlisle United v Hartlepool United",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-halifax-town-v-scunthorpe-united-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Halifax Town",
+      "away_team": "Scunthorpe United",
+      "fixture": "Halifax Town v Scunthorpe United",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hornchurch-v-boreham-wood-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Hornchurch",
+      "away_team": "Boreham Wood",
+      "fixture": "Hornchurch v Boreham Wood",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-sutton-united-v-southend-united-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Sutton United",
+      "away_team": "Southend United",
+      "fixture": "Sutton United v Southend United",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tamworth-v-kidderminster-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Tamworth",
+      "away_team": "Kidderminster",
+      "fixture": "Tamworth v Kidderminster",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-woking-v-yeovil-town-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Woking",
+      "away_team": "Yeovil Town",
+      "fixture": "Woking v Yeovil Town",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-worthing-v-aldershot-1500z",
+      "competition": "English National League 1 - Week 25",
+      "home_team": "Worthing",
+      "away_team": "Aldershot",
+      "fixture": "Worthing v Aldershot",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-dagenham-redbridge-v-maidstone-united-1500z",
+      "competition": "English National League South - National League South - 24",
+      "home_team": "Dagenham & Redbridge",
+      "away_team": "Maidstone United",
+      "fixture": "Dagenham & Redbridge v Maidstone United",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-globe-soccer-awards-1500z",
+      "competition": "Globe Soccer Awards 2026 - Dubai, UAE",
+      "home_team": "- Globe Soccer Awards -",
+      "away_team": "",
+      "fixture": "- Globe Soccer Awards -",
+      "kickoff_utc": "2026-12-28T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798470000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena M1 Premium MKD HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.246 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.246 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Premium 1 BiH HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": null,
+              "symbol_rate": null,
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": null,
+              "symbol_rate": null,
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Premium 1 Slovenija",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Arena Premium 1 Srbija HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports US Español",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports US HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN España ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Great Britain (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-GB/signin",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Ireland ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.dazn.com/en-IE/home",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Shahid MBC ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://shahid.mbc.net/en/livestream",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport News Deutsch HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1N",
+              "frequency": "12.304 H",
+              "symbol_rate": "27500 - 9/10",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky Sport Uno Italia HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "11.958 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "YouTube: Globe Soccer Awards",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.youtube.com/@GlobeSoccer",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-mar-timo-v-sporting-braga-1800z",
+      "competition": "Portuguese Liga 1 - Week 16",
+      "home_team": "Marítimo",
+      "away_team": "Sporting Braga",
+      "fixture": "Marítimo v Sporting Braga",
+      "kickoff_utc": "2026-12-28T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1798480800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect Türkiye",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.beinconnect.com.tr/spor",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 4 HD max",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "11.471 V",
+              "symbol_rate": "29950 - 3/4",
+              "encryption": "MPEG-4 Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports Türkiye 3 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "42.0°e",
+              "satellite": "Turksat 3A",
+              "frequency": "11.676 V",
+              "symbol_rate": "24444 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "7.0°e",
+              "satellite": "Eutelsat 7C",
+              "frequency": "10.887 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Cytavision Sports 7 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Eleven Sports 1 Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Mediaguard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "11.938 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.399 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport TV2 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sportdigital FUSSBALL HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-gil-vicente-v-arouca-1845z",
+      "competition": "Portuguese Liga 1 - Week 16",
+      "home_team": "Gil Vicente",
+      "away_team": "Arouca",
+      "fixture": "Gil Vicente v Arouca",
+      "kickoff_utc": "2026-12-28T18:45:00Z",
+      "kickoff_time_utc": "18:45",
+      "kickoff_timestamp": 1798483500,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sport TV3 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fc-porto-v-nacional-madeira-2045z",
+      "competition": "Portuguese Liga 1 - Week 16",
+      "home_team": "FC Porto",
+      "away_team": "Nacional Madeira",
+      "fixture": "FC Porto v Nacional Madeira",
+      "kickoff_utc": "2026-12-28T20:45:00Z",
+      "kickoff_time_utc": "20:45",
+      "kickoff_timestamp": 1798490700,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena M1 Premium MKD HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.246 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.246 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Premium 1 Srbija HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect Türkiye",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.beinconnect.com.tr/spor",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "12.564 V",
+              "symbol_rate": "29950 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports Türkiye 4 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "42.0°e",
+              "satellite": "Turksat 3A",
+              "frequency": "11.676 V",
+              "symbol_rate": "24444 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "7.0°e",
+              "satellite": "Eutelsat 7C",
+              "frequency": "11.637 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Cytavision Sports 7 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Eleven Sports 1 Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.488 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Mediaguard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "12.130 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport 1 Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport TV1 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sportdigital FUSSBALL HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    }
+  ]
+}

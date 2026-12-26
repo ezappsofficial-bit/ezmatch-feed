@@ -1,0 +1,5672 @@
+{
+  "schema_version": 1,
+  "source": "https://liveonsat.com/2day.php?start_dd=01&start_mm=01&start_yyyy=2027&end_dd=01&end_mm=01&end_yyyy=2027",
+  "fetched_at_utc": "2026-12-26T16:31:09Z",
+  "schedule_date_utc": "2027-01-01",
+  "schedule_date_label": "Friday, 1st January",
+  "sport": "Football",
+  "match_count": 42,
+  "matches": [
+    {
+      "id": "2027-01-01-auckland-fc-v-adelaide-united-0400z",
+      "competition": "Australian A League - Week 11",
+      "home_team": "Auckland FC",
+      "away_team": "Adelaide United",
+      "fixture": "Auckland FC v Adelaide United",
+      "kickoff_utc": "2027-01-01T04:00:00Z",
+      "kickoff_time_utc": "04:00",
+      "kickoff_timestamp": 1798776000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 1 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-newcastle-jets-v-wellington-phoenix-0600z",
+      "competition": "Australian W-League - Week 10",
+      "home_team": "Newcastle Jets",
+      "away_team": "Wellington Phoenix",
+      "fixture": "Newcastle Jets v Wellington Phoenix",
+      "kickoff_utc": "2027-01-01T06:00:00Z",
+      "kickoff_time_utc": "06:00",
+      "kickoff_timestamp": 1798783200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 3 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.597 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-western-sydney-v-macarthur-fc-0800z",
+      "competition": "Australian A League - Week 11",
+      "home_team": "Western Sydney",
+      "away_team": "Macarthur FC",
+      "fixture": "Western Sydney v Macarthur FC",
+      "kickoff_utc": "2027-01-01T08:00:00Z",
+      "kickoff_time_utc": "08:00",
+      "kickoff_timestamp": 1798790400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 1 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-millwall-v-wolves-1230z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Millwall",
+      "away_team": "Wolves",
+      "fixture": "Millwall v Wolves",
+      "kickoff_utc": "2027-01-01T12:30:00Z",
+      "kickoff_time_utc": "12:30",
+      "kickoff_timestamp": 1798806600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena Sport 1 Hrvatska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Connect MENA HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.bein.net/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports Australia 3 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports MENA 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA English 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "12.130 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Nova Sport 4 Czech HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Go UK [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports Football HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky UK Ultra HD 1",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.246 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport TV3 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TVP Sport Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Mediaguard"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "V Sport Premium HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay 2 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Viaplay TV Suomi HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Voyo Player Slovakia [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://voyo.markiza.sk/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-abha-club-v-al-fateh-1250z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "Abha Club",
+      "away_team": "Al Fateh",
+      "fixture": "Abha Club v Al Fateh",
+      "kickoff_utc": "2027-01-01T12:50:00Z",
+      "kickoff_time_utc": "12:50",
+      "kickoff_timestamp": 1798807800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-maccabi-kiryat-gat-v-ironi-modi-in-1300z",
+      "competition": "Israeli Liga Leumit (2nd) - Week 18",
+      "home_team": "Maccabi Kiryat Gat",
+      "away_team": "Ironi Modi'in",
+      "fixture": "Maccabi Kiryat Gat v Ironi Modi'in",
+      "kickoff_utc": "2027-01-01T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798808400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "5 SPORT Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.140 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-hapoel-kfar-saba-v-maccabi-herzliya-1300z",
+      "competition": "Israeli Liga Leumit (2nd) - Week 18",
+      "home_team": "Hapoel Kfar Saba",
+      "away_team": "Maccabi Herzliya",
+      "fixture": "Hapoel Kfar Saba v Maccabi Herzliya",
+      "kickoff_utc": "2027-01-01T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798808400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "5 SPORT Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.140 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bnei-yehuda-v-hapoel-acco-1300z",
+      "competition": "Israeli Liga Leumit (2nd) - Week 18",
+      "home_team": "Bnei Yehuda",
+      "away_team": "Hapoel Acco",
+      "fixture": "Bnei Yehuda v Hapoel Acco",
+      "kickoff_utc": "2027-01-01T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798808400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "5 SPORT Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.140 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-hapoel-ra-anana-v-hapoel-afula-1300z",
+      "competition": "Israeli Liga Leumit (2nd) - Week 18",
+      "home_team": "Hapoel Ra'anana",
+      "away_team": "Hapoel Afula",
+      "fixture": "Hapoel Ra'anana v Hapoel Afula",
+      "kickoff_utc": "2027-01-01T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798808400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "5 SPORT Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.140 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-maccabi-ahi-nazareth-v-maccabi-jaffa-1300z",
+      "competition": "Israeli Liga Leumit (2nd) - Week 18",
+      "home_team": "Maccabi Ahi Nazareth",
+      "away_team": "Maccabi Jaffa",
+      "fixture": "Maccabi Ahi Nazareth v Maccabi Jaffa",
+      "kickoff_utc": "2027-01-01T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798808400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "5 SPORT Israel HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.140 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Dror 1",
+              "frequency": "11.259 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-neom-sc-v-al-ahli-1400z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "NEOM SC",
+      "away_team": "Al Ahli",
+      "fixture": "NEOM SC v Al Ahli",
+      "kickoff_utc": "2027-01-01T14:00:00Z",
+      "kickoff_time_utc": "14:00",
+      "kickoff_timestamp": 1798812000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sport TV1 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sportdigital FUSSBALL HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Spíler 1 TV Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "10.722 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "MPEG-4 Conax"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "11.389 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Premium (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://tv2play.hu/musorok?mufajok=sport&rendezes=nepszeruseg",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-pen-y-bont-v-cambrian-united-1430z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Pen-Y-Bont",
+      "away_team": "Cambrian United",
+      "fixture": "Pen-Y-Bont v Cambrian United",
+      "kickoff_utc": "2027-01-01T14:30:00Z",
+      "kickoff_time_utc": "14:30",
+      "kickoff_timestamp": 1798813800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-flint-town-united-v-llandudno-1430z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Flint Town United",
+      "away_team": "Llandudno",
+      "fixture": "Flint Town United v Llandudno",
+      "kickoff_utc": "2027-01-01T14:30:00Z",
+      "kickoff_time_utc": "14:30",
+      "kickoff_timestamp": 1798813800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-llansawel-v-haverfordwest-1430z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Llansawel",
+      "away_team": "Haverfordwest",
+      "fixture": "Llansawel v Haverfordwest",
+      "kickoff_utc": "2027-01-01T14:30:00Z",
+      "kickoff_time_utc": "14:30",
+      "kickoff_timestamp": 1798813800,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-accrington-stanley-v-shrewsbury-town-1500z",
+      "competition": "English League Two - Week 23",
+      "home_team": "Accrington Stanley",
+      "away_team": "Shrewsbury Town",
+      "fixture": "Accrington Stanley v Shrewsbury Town",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena Premium 1 Slovenija",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Arena Sport 2 Hrvatska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.554 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.554 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.554 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.595 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Connect MENA HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.bein.net/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports Australia 2 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports MENA 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA English 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "11.390 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "11.390 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "11.938 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.399 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Nova Sport 4 Czech HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Go UK [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports Football HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky UK Ultra HD 1",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.246 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Viaplay TV Suomi HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Voyo Player Slovakia [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://voyo.markiza.sk/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-west-bromwich-albion-v-stoke-city-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "West Bromwich Albion",
+      "away_team": "Stoke City",
+      "fixture": "West Bromwich Albion v Stoke City",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ TV HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.226 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.148 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "V Sport 1 Sverige HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wrexham-v-bolton-wanderers-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Wrexham",
+      "away_team": "Bolton Wanderers",
+      "fixture": "Wrexham v Bolton Wanderers",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena Sport 1 Hrvatska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Sport 1 Slovenija HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect MENA HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.bein.net/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports Australia 3 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 5 HD max",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "11.471 V",
+              "symbol_rate": "29950 - 3/4",
+              "encryption": "MPEG-4 Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA English 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "12.130 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Match 4 Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Nova Sport 3 Czech HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "SuperSport Kickoff HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.594 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.514 H",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 360",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "36.1°e",
+              "satellite": "Express AMU1",
+              "frequency": "12.130 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TVP Sport Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Mediaguard"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "10.834 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay 2 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Voyo Player Slovakia [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://voyo.markiza.sk/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-watford-v-queens-park-rangers-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Watford",
+      "away_team": "Queens Park Rangers",
+      "fixture": "Watford v Queens Park Rangers",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-southampton-v-cardiff-city-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Southampton",
+      "away_team": "Cardiff City",
+      "fixture": "Southampton v Cardiff City",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-birmingham-city-v-portsmouth-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Birmingham City",
+      "away_team": "Portsmouth",
+      "fixture": "Birmingham City v Portsmouth",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bristol-city-v-west-ham-united-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Bristol City",
+      "away_team": "West Ham United",
+      "fixture": "Bristol City v West Ham United",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "V Sport Premium HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-derby-county-v-blackburn-rovers-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Derby County",
+      "away_team": "Blackburn Rovers",
+      "fixture": "Derby County v Blackburn Rovers",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-middlesbrough-v-preston-n-e-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Middlesbrough",
+      "away_team": "Preston N.E.",
+      "fixture": "Middlesbrough v Preston N.E.",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "V Sport Football HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.809 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-norwich-city-v-lincoln-city-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Norwich City",
+      "away_team": "Lincoln City",
+      "fixture": "Norwich City v Lincoln City",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-swansea-city-v-charlton-athletic-1500z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Swansea City",
+      "away_team": "Charlton Athletic",
+      "fixture": "Swansea City v Charlton Athletic",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-sheffield-wednesday-v-huddersfield-town-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Sheffield Wednesday",
+      "away_team": "Huddersfield Town",
+      "fixture": "Sheffield Wednesday v Huddersfield Town",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-afc-wimbledon-v-peterborough-united-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "AFC Wimbledon",
+      "away_team": "Peterborough United",
+      "fixture": "AFC Wimbledon v Peterborough United",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-barnsley-v-notts-county-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Barnsley",
+      "away_team": "Notts County",
+      "fixture": "Barnsley v Notts County",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-blackpool-v-doncaster-rovers-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Blackpool",
+      "away_team": "Doncaster Rovers",
+      "fixture": "Blackpool v Doncaster Rovers",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bromley-v-stevenage-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Bromley",
+      "away_team": "Stevenage",
+      "fixture": "Bromley v Stevenage",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-leyton-orient-v-oxford-united-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Leyton Orient",
+      "away_team": "Oxford United",
+      "fixture": "Leyton Orient v Oxford United",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-reading-v-milton-keynes-dons-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Reading",
+      "away_team": "Milton Keynes Dons",
+      "fixture": "Reading v Milton Keynes Dons",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wigan-athletic-v-bradford-city-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Wigan Athletic",
+      "away_team": "Bradford City",
+      "fixture": "Wigan Athletic v Bradford City",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wycombe-wanderers-v-leicester-city-1500z",
+      "competition": "English League One - Week 23",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Leicester City",
+      "fixture": "Wycombe Wanderers v Leicester City",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Sky Sports+ [via APP]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-al-nassr-v-al-hilal-1630z",
+      "competition": "Saudi Pro League - Week 17",
+      "home_team": "Al Nassr",
+      "away_team": "Al Hilal",
+      "fixture": "Al Nassr v Al Hilal",
+      "kickoff_utc": "2027-01-01T16:30:00Z",
+      "kickoff_time_utc": "16:30",
+      "kickoff_timestamp": 1798821000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "DAZN Deutsch ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN France ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Polsat Sport 3 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport TV1 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sportdigital FUSSBALL HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1L",
+              "frequency": "11.186 V",
+              "symbol_rate": "22000 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Spíler 1 TV Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.766 V",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "10.722 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "MPEG-4 Conax"
+            },
+            {
+              "position": "4.0°w",
+              "satellite": "Amos 3",
+              "frequency": "11.389 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Thmanyah KSA [app]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        },
+        {
+          "name": "TV2 Play Premium (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://tv2play.hu/musorok?mufajok=sport&rendezes=nepszeruseg",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-colwyn-bay-v-caernarfon-town-1715z",
+      "competition": "Cymru Premier - Week 22",
+      "home_team": "Colwyn Bay",
+      "away_team": "Caernarfon Town",
+      "fixture": "Colwyn Bay v Caernarfon Town",
+      "kickoff_utc": "2027-01-01T17:15:00Z",
+      "kickoff_time_utc": "17:15",
+      "kickoff_timestamp": 1798823700,
+      "notes": null,
+      "channels": [
+        {
+          "name": "BBC iPlayer (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.bbc.co.uk/iplayer",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "BBC iPlayer 4K (geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.bbc.co.uk/iplayer",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Cymru Football TV [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.cymrufootball.tv/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "S4C *RED button",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.051 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "Free To Air"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "S4C Clic ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.s4c.cymru/clic/Categories/5",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "S4C Digital HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.426 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "Free To Air HD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "S4C Sgorio Cymru [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://sgorio.cymru/live-games/?lang=en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "YouTube: Sgorio",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.youtube.com/Sgorio",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-burnley-v-sheffield-united-1730z",
+      "competition": "English Championship - Week 25",
+      "home_team": "Burnley",
+      "away_team": "Sheffield United",
+      "fixture": "Burnley v Sheffield United",
+      "kickoff_utc": "2027-01-01T17:30:00Z",
+      "kickoff_time_utc": "17:30",
+      "kickoff_timestamp": 1798824600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena Premium 1 Srbija HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Sport 1 Hrvatska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Sport 1 Slovenija HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect FRANCE",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.beinsports.com/france/se-connecter",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect MENA HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.bein.net/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports Australia 3 HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports France 4 HD max",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1M",
+              "frequency": "11.856 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "5.0°w",
+              "satellite": "Eutelsat 5 West A",
+              "frequency": "11.471 V",
+              "symbol_rate": "29950 - 3/4",
+              "encryption": "MPEG-4 Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA English 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "11.390 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "11.390 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Magenta Hellas Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "12.130 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "9.0°e",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12.284 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Nova Sport 4 Czech HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3B",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.977 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Paramount+ USA ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Go UK [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports Football HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky Sports Main Event HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.856 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky Sports Main Event UHD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.207 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky UK Ultra HD 1",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.246 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sport TV2 Portugal HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "30.0°w",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12.246 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport Kickoff HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.594 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.514 H",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 360",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "36.1°e",
+              "satellite": "Express AMU1",
+              "frequency": "12.130 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "TV2 Play Norge ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://play.tv2.no/sport",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "V Sport Premium HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay 2 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Ísland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Voyo Player Slovakia [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://voyo.markiza.sk/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-leeds-united-v-everton-2000z",
+      "competition": "English Premier League - Week 19",
+      "home_team": "Leeds United",
+      "away_team": "Everton",
+      "fixture": "Leeds United v Everton",
+      "kickoff_utc": "2027-01-01T20:00:00Z",
+      "kickoff_time_utc": "20:00",
+      "kickoff_timestamp": 1798833600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arena Premium 1 Srbija HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.402 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.366 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Sport 1 Hrvatska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "16.0°e",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11.678 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Arena Sport 1 Slovenija HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect MENA HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://connect.bein.net/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Connect Türkiye",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.beinconnect.com.tr/spor/",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "beIN Sports MENA 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.810 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "8.0°w",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11.013 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "beIN Sports MENA English 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "25.5°e",
+              "satellite": "Eshail 2",
+              "frequency": "10.850 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Canal+ Cesko HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.070 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.070 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.070 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "12.070 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Canal+ Extra 1 Polska HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.278 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13G",
+              "frequency": "11.278 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Canal+ Foot HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1P",
+              "frequency": "12.012 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "19.2°e",
+              "satellite": "Astra 1P",
+              "frequency": "12.012 V",
+              "symbol_rate": "29700 - 2/3",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Canal+ Sport Cesko HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": "https://livetv.skylink.cz",
+          "satellites": [
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "11.973 V",
+              "symbol_rate": "29900 - 3/4",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "11.973 V",
+              "symbol_rate": "29900 - 3/4",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "11.973 V",
+              "symbol_rate": "29900 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "23.5°e",
+              "satellite": "Astra 3C",
+              "frequency": "11.973 V",
+              "symbol_rate": "29900 - 3/4",
+              "encryption": "HD Viaccess"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Coupang Play OTT",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.coupangplay.com/en",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Canada ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "DAZN España ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "DAZN Portugal ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Go3 Extra Sport Baltics ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://go3.tv/extra_sports",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Match 4 Hungary HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Conax"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Cryptoworks"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "0.6°w",
+              "satellite": "Thor 7",
+              "frequency": "12.130 H",
+              "symbol_rate": "28000 - 7/8",
+              "encryption": "NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Conax"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD CryptoWorks"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "11.823 H",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "HD NagraVision"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Monomax Streaming ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.monomax.me/premierleague",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Nova Sports Premier League HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "13.0°e",
+              "satellite": "Hotbird 13F",
+              "frequency": "11.804 V",
+              "symbol_rate": "29700 - 3/4",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Play Sports 1 Belgium",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Premier League+ [APP] ($/geo/R)",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "Download APP"
+            }
+          ]
+        },
+        {
+          "name": "Sky Go UK [online]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 8 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sports Main Event HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.856 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky Sports Main Event UHD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.207 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky Sports Premier League HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.090 V",
+              "symbol_rate": "29500 - 8/9",
+              "encryption": "MPEG-4 NDS"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "12.012 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2E",
+              "frequency": "11.934 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.266 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sky UK Ultra HD 1",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2F",
+              "frequency": "12.246 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD VideoGuard"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.594 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 36",
+              "frequency": "11.808 H",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport MáXimo 2A HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "36.1°e",
+              "satellite": "Express AMU1",
+              "frequency": "12.169 H",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "HD Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "SuperSport Premier League HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.554 V",
+              "symbol_rate": "30000 - 2/3",
+              "encryption": "HD Irdeto"
+            },
+            {
+              "position": "68.5°e",
+              "satellite": "Intelsat 20",
+              "frequency": "11.130 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "USA Network HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "V Sport Premium HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD NagraVision"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 6",
+              "frequency": "10.903 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay 2 Urheilu HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "0.8°w",
+              "satellite": "Thor 5",
+              "frequency": "11.278 V",
+              "symbol_rate": "25000 - 3/4",
+              "encryption": "HD Conax"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "ViaPlay Danmark HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Nederland HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Norge HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Suomi HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "ViaPlay Sverige HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream",
+              "access": "LiveOnSat.com"
+            }
+          ]
+        },
+        {
+          "name": "VOYO Pro TV Romania [$]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://voyo.protv.ro/premier-league",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-al-ahly-v-petrojet-1500z",
+      "competition": "Egypt Cup",
+      "home_team": "Al Ahly",
+      "away_team": "Petrojet",
+      "fixture": "Al Ahly v Petrojet",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_time_utc": "15:00",
+      "kickoff_timestamp": 1798815600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "ON Sport 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11977 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-t-91e1a9d4-v-al-fateh-1250z",
+      "competition": "Saudi Pro League",
+      "home_team": "أبها",
+      "away_team": "Al-Fateh",
+      "fixture": "أبها v Al-Fateh",
+      "kickoff_utc": "2027-01-01T12:50:00Z",
+      "kickoff_time_utc": "12:50",
+      "kickoff_timestamp": 1798807800,
+      "notes": null,
+      "channels": []
+    },
+    {
+      "id": "2027-01-01-t-cd9fe810-v-al-ahli-saudi-1400z",
+      "competition": "Saudi Pro League",
+      "home_team": "نادي نيوم",
+      "away_team": "Al-Ahli Saudi",
+      "fixture": "نادي نيوم v Al-Ahli Saudi",
+      "kickoff_utc": "2027-01-01T14:00:00Z",
+      "kickoff_time_utc": "14:00",
+      "kickoff_timestamp": 1798812000,
+      "notes": null,
+      "channels": []
+    },
+    {
+      "id": "2027-01-01-t-baf76ded-v-t-02c8016a-1330z",
+      "competition": "Iraq Stars League",
+      "home_team": "غاز الشمال",
+      "away_team": "ديالى",
+      "fixture": "غاز الشمال v ديالى",
+      "kickoff_utc": "2027-01-01T13:30:00Z",
+      "kickoff_time_utc": "13:30",
+      "kickoff_timestamp": 1798810200,
+      "notes": null,
+      "channels": []
+    }
+  ]
+}

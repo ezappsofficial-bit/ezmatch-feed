@@ -1,0 +1,9 @@
+{
+  "last_success_utc": "2026-12-26T16:30:54Z",
+  "last_attempt_utc": "2026-12-26T16:30:54Z",
+  "status": "ok",
+  "schema_version": 1,
+  "match_count": 115,
+  "schedule_date_utc": "2026-12-26",
+  "stale_warning": false
+}
