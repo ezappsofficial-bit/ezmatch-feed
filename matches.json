@@ -1,0 +1,1262 @@
+{
+  "schema_version": 1,
+  "source": "https://liveonsat.com/2day.php",
+  "fetched_at_utc": "2027-01-02T20:09:34Z",
+  "schedule_date_utc": "2027-01-02",
+  "schedule_date_label": "Friday, 1st January",
+  "sport": "Football",
+  "match_count": 18,
+  "matches": [
+    {
+      "id": "2027-01-02-wellington-phoenix-v-newcastle-jets-0400z",
+      "competition": "Australian A League - Week 11",
+      "home_team": "Wellington Phoenix",
+      "away_team": "Newcastle Jets",
+      "fixture": "Wellington Phoenix v Newcastle Jets",
+      "kickoff_utc": "2027-01-02T04:00:00Z",
+      "kickoff_time_utc": "04:00",
+      "kickoff_timestamp": 1798862400,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 1 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-sydney-fc-v-brisbane-roar-0550z",
+      "competition": "Australian W-League - Week 10",
+      "home_team": "Sydney FC",
+      "away_team": "Brisbane Roar",
+      "fixture": "Sydney FC v Brisbane Roar",
+      "kickoff_utc": "2027-01-02T05:50:00Z",
+      "kickoff_time_utc": "05:50",
+      "kickoff_timestamp": 1798869000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 3 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 2 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.597 V",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-canberra-united-v-melbourne-victory-0600z",
+      "competition": "Australian W-League - Week 10",
+      "home_team": "Canberra United",
+      "away_team": "Melbourne Victory",
+      "fixture": "Canberra United v Melbourne Victory",
+      "kickoff_utc": "2027-01-02T06:00:00Z",
+      "kickoff_time_utc": "06:00",
+      "kickoff_timestamp": 1798869600,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 5 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.798 R",
+              "symbol_rate": "19167 - 3/5",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "57.0°e",
+              "satellite": "NSS 12",
+              "frequency": "3.775 L",
+              "symbol_rate": "09583 - 2/3",
+              "encryption": "Irdeto [c]"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            },
+            {
+              "position": "10.0°e",
+              "satellite": "Eutelsat 10B",
+              "frequency": "11.222 V",
+              "symbol_rate": "30000 - 5/6",
+              "encryption": "Irdeto"
+            },
+            {
+              "position": "40.5°w",
+              "satellite": "SES 6",
+              "frequency": "4.132 R",
+              "symbol_rate": "22500 - 3/5",
+              "encryption": "Irdeto [c]"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-western-sydney-v-adelaide-united-0700z",
+      "competition": "Australian W-League - Week 10",
+      "home_team": "Western Sydney",
+      "away_team": "Adelaide United",
+      "fixture": "Western Sydney v Adelaide United",
+      "kickoff_utc": "2027-01-02T07:00:00Z",
+      "kickoff_time_utc": "07:00",
+      "kickoff_timestamp": 1798873200,
+      "notes": null,
+      "channels": [
+        {
+          "name": "HBO Max (uk only) [$/geo/R]",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": "https://www.hbomax.com",
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 4 NZ HD",
+          "delivery": "platform",
+          "is_free": false,
+          "access": "iptv_streaming",
+          "url": null,
+          "satellites": [],
+          "platforms": [
+            {
+              "name": "IPTV/Stream"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports 3 HD",
+          "delivery": "satellite",
+          "is_free": false,
+          "access": "encrypted",
+          "url": null,
+          "satellites": [
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.582 H",
+              "symbol_rate": "23000 - 2/3",
+              "encryption": "HD VideoGuard"
+            },
+            {
+              "position": "28.2°e",
+              "satellite": "Astra 2G",
+              "frequency": "11.612 H",
+              "symbol_rate": "22000 - 5/6",
+              "encryption": "VideoGuard"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-al-dhafra-v-ajman-club-1255z",
+      "competition": "UAE Pro League",
+      "home_team": "Al Dhafra",
+      "away_team": "Ajman Club",
+      "fixture": "Al Dhafra v Ajman Club",
+      "kickoff_utc": "2027-01-02T12:55:00Z",
+      "kickoff_time_utc": "12:55",
+      "kickoff_timestamp": 1798894500,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Abu Dhabi Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11411 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11804 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Dubai Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11785 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12130 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12418 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sharjah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11012 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11823 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "away_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png/small"
+    },
+    {
+      "id": "2027-01-02-dubai-united-v-al-ain-1255z",
+      "competition": "UAE Pro League",
+      "home_team": "Dubai United",
+      "away_team": "Al Ain",
+      "fixture": "Dubai United v Al Ain",
+      "kickoff_utc": "2027-01-02T12:55:00Z",
+      "kickoff_time_utc": "12:55",
+      "kickoff_timestamp": 1798894500,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Abu Dhabi Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11411 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11804 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Dubai Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11785 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12130 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12418 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sharjah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11012 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11823 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "home_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/ko3xtx1783529180.png/small",
+      "away_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png/small"
+    },
+    {
+      "id": "2027-01-02-olympique-b-ja-v-club-africain-tunis-1300z",
+      "competition": "Tunisian Ligue 1",
+      "home_team": "Olympique Béja",
+      "away_team": "Club Africain Tunis",
+      "fixture": "Olympique Béja v Club Africain Tunis",
+      "kickoff_utc": "2027-01-02T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798894800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Watania 1",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "SD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "12149 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Watania 2",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-esperance-st-v-ca-bizertin-1300z",
+      "competition": "Tunisian Ligue 1",
+      "home_team": "Esperance ST",
+      "away_team": "CA Bizertin",
+      "fixture": "Esperance ST v CA Bizertin",
+      "kickoff_utc": "2027-01-02T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798894800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Watania 1",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "SD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "12149 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Watania 2",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "home_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png/small"
+    },
+    {
+      "id": "2027-01-02-as-marsa-v-stade-tunisien-1300z",
+      "competition": "Tunisian Ligue 1",
+      "home_team": "AS Marsa",
+      "away_team": "Stade Tunisien",
+      "fixture": "AS Marsa v Stade Tunisien",
+      "kickoff_utc": "2027-01-02T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798894800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Watania 1",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "SD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "12149 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Watania 2",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-es-metlaoui-v-progres-sakiet-1300z",
+      "competition": "Tunisian Ligue 1",
+      "home_team": "ES Metlaoui",
+      "away_team": "Progres Sakiet",
+      "fixture": "ES Metlaoui v Progres Sakiet",
+      "kickoff_utc": "2027-01-02T13:00:00Z",
+      "kickoff_time_utc": "13:00",
+      "kickoff_timestamp": 1798894800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Watania 1",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "SD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "12149 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "SD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Watania 2",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 7/8",
+              "encryption": "FTA"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11657 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12643 H",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-al-faysaly-v-al-riyadh-sc-1330z",
+      "competition": "Saudi Pro League",
+      "home_team": "Al Faysaly",
+      "away_team": "Al Riyadh SC",
+      "fixture": "Al Faysaly v Al Riyadh SC",
+      "kickoff_utc": "2027-01-02T13:30:00Z",
+      "kickoff_time_utc": "13:30",
+      "kickoff_timestamp": 1798896600,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Thmanyah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11919 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HEVC"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-diriyah-v-al-shabab-riyadh-1455z",
+      "competition": "Saudi Pro League",
+      "home_team": "Diriyah",
+      "away_team": "Al Shabab Riyadh",
+      "fixture": "Diriyah v Al Shabab Riyadh",
+      "kickoff_utc": "2027-01-02T14:55:00Z",
+      "kickoff_time_utc": "14:55",
+      "kickoff_timestamp": 1798901700,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Thmanyah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11919 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HEVC"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-al-wasl-v-al-nasr-dubai-1545z",
+      "competition": "UAE Pro League",
+      "home_team": "Al Wasl",
+      "away_team": "Al Nasr Dubai",
+      "fixture": "Al Wasl v Al Nasr Dubai",
+      "kickoff_utc": "2027-01-02T15:45:00Z",
+      "kickoff_time_utc": "15:45",
+      "kickoff_timestamp": 1798904700,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Abu Dhabi Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11411 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11804 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Dubai Sports 1 HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11785 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12130 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "12418 H",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        },
+        {
+          "name": "Sharjah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11012 V",
+              "symbol_rate": "27500 - 5/6",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11823 V",
+              "symbol_rate": "30000 - 3/4",
+              "encryption": "FTA"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "home_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/s3o3ew1578859398.png/small"
+    },
+    {
+      "id": "2027-01-02-hassania-agadir-v-amal-tiznit-1600z",
+      "competition": "Botola Pro",
+      "home_team": "Hassania Agadir",
+      "away_team": "Amal Tiznit",
+      "fixture": "Hassania Agadir v Amal Tiznit",
+      "kickoff_utc": "2027-01-02T16:00:00Z",
+      "kickoff_time_utc": "16:00",
+      "kickoff_timestamp": 1798905600,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Arryadia HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11474 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11514 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-qadisiya-v-al-khaleej-club-1630z",
+      "competition": "Saudi Pro League",
+      "home_team": "Qadisiya",
+      "away_team": "Al Khaleej Club",
+      "fixture": "Qadisiya v Al Khaleej Club",
+      "kickoff_utc": "2027-01-02T16:30:00Z",
+      "kickoff_time_utc": "16:30",
+      "kickoff_timestamp": 1798907400,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Thmanyah Sports HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "11919 H",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "26.0°e",
+              "satellite": "Badr 8",
+              "frequency": "12015 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HEVC"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "away_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png/small"
+    },
+    {
+      "id": "2027-01-02-wydad-temara-v-el-jadida-1800z",
+      "competition": "Botola Pro",
+      "home_team": "Wydad Temara",
+      "away_team": "El Jadida",
+      "fixture": "Wydad Temara v El Jadida",
+      "kickoff_utc": "2027-01-02T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1798912800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Arryadia HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11474 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11514 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        }
+      ],
+      "away_team_logo": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png/small"
+    },
+    {
+      "id": "2027-01-02-cr-khemis-zemamra-v-maghreb-t-touan-1800z",
+      "competition": "Botola Pro",
+      "home_team": "CR Khemis Zemamra",
+      "away_team": "Maghreb Tétouan",
+      "fixture": "CR Khemis Zemamra v Maghreb Tétouan",
+      "kickoff_utc": "2027-01-02T18:00:00Z",
+      "kickoff_time_utc": "18:00",
+      "kickoff_timestamp": 1798912800,
+      "notes": "FT",
+      "channels": [
+        {
+          "name": "Arryadia HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11474 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11514 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-ittihad-tanger-v-codm-meknes-2000z",
+      "competition": "Botola Pro",
+      "home_team": "Ittihad Tanger",
+      "away_team": "CODM Meknes",
+      "fixture": "Ittihad Tanger v CODM Meknes",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "kickoff_time_utc": "20:00",
+      "kickoff_timestamp": 1798920000,
+      "notes": null,
+      "channels": [
+        {
+          "name": "Arryadia HD",
+          "delivery": "satellite",
+          "is_free": true,
+          "access": "free_to_air",
+          "url": null,
+          "satellites": [
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11474 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "13.0°e",
+              "satellite": "Hot Bird 13G",
+              "frequency": "10873 V",
+              "symbol_rate": "27500 - 3/4",
+              "encryption": "FTA",
+              "quality": "HD"
+            },
+            {
+              "position": "7.0°w",
+              "satellite": "Nilesat",
+              "frequency": "11514 V",
+              "symbol_rate": "27500 - 2/3",
+              "encryption": "FTA",
+              "quality": "HD"
+            }
+          ],
+          "platforms": []
+        }
+      ]
+    }
+  ]
+}

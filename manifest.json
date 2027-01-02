@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2027-01-02T20:09:36Z",
+  "primary_date_utc": "2027-01-02",
+  "days": [
+    {
+      "schedule_date_utc": "2027-01-02",
+      "matches_url": "days/2027-01-02.json",
+      "url": "days/2027-01-02.json",
+      "match_count": 18
+    },
+    {
+      "schedule_date_utc": "2027-01-03",
+      "matches_url": "days/2027-01-03.json",
+      "url": "days/2027-01-03.json",
+      "match_count": 71
+    },
+    {
+      "schedule_date_utc": "2027-01-04",
+      "matches_url": "days/2027-01-04.json",
+      "url": "days/2027-01-04.json",
+      "match_count": 26
+    },
+    {
+      "schedule_date_utc": "2027-01-05",
+      "matches_url": "days/2027-01-05.json",
+      "url": "days/2027-01-05.json",
+      "match_count": 22
+    },
+    {
+      "schedule_date_utc": "2027-01-06",
+      "matches_url": "days/2027-01-06.json",
+      "url": "days/2027-01-06.json",
+      "match_count": 21
+    },
+    {
+      "schedule_date_utc": "2027-01-07",
+      "matches_url": "days/2027-01-07.json",
+      "url": "days/2027-01-07.json",
+      "match_count": 10
+    },
+    {
+      "schedule_date_utc": "2027-01-08",
+      "matches_url": "days/2027-01-08.json",
+      "url": "days/2027-01-08.json",
+      "match_count": 28
+    },
+    {
+      "schedule_date_utc": "2027-01-09",
+      "matches_url": "days/2027-01-09.json",
+      "url": "days/2027-01-09.json",
+      "match_count": 145
+    },
+    {
+      "schedule_date_utc": "2027-01-10",
+      "matches_url": "days/2027-01-10.json",
+      "url": "days/2027-01-10.json",
+      "match_count": 106
+    },
+    {
+      "schedule_date_utc": "2027-01-11",
+      "matches_url": "days/2027-01-11.json",
+      "url": "days/2027-01-11.json",
+      "match_count": 11
+    }
+  ]
+}

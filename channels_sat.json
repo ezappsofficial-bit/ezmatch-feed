@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "updated_at_utc": "2026-12-26T00:00:00Z",
+  "note": "Standalone multi-satellite channel transponder catalog decoupled from scrapers. Unmapped channels remain non-blocking and render cleanly with fallback labels.",
+  "channels": {
+    "on_time_sports_1": {
+      "canonical_name": "ON Sport 1 HD",
+      "arabic_name": "أون سبورت 1",
+      "aliases": [
+        "ON Sport",
+        "ON Sport HD",
+        "ON Sport SD",
+        "ON Sport 1",
+        "ON Sport 1 HD",
+        "ON Time Sports",
+        "ON Time Sports 1",
+        "ON Time Sports 1 HD",
+        "ONTime Sports 1",
+        "ONSport",
+        "ONSport 1",
+        "أون سبورت",
+        "أون سبورت 1",
+        "اون سبورت",
+        "اون سبورت 1",
+        "أون تايم سبورت",
+        "أون تايم سبورت 1",
+        "أون تايم سبورتس 1",
+        "اون تايم سبورت 1",
+        "اون تايم سبورتس 1"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11977",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "12015",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "SD"
+        }
+      ]
+    },
+    "on_time_sports_2": {
+      "canonical_name": "ON Sport 2 HD",
+      "arabic_name": "أون سبورت 2",
+      "aliases": [
+        "ON Sport 2",
+        "ON Sport 2 HD",
+        "ON Time Sports 2",
+        "ON Time Sports 2 HD",
+        "ONTime Sports 2",
+        "ONSport 2",
+        "أون سبورت 2",
+        "اون سبورت 2",
+        "أون تايم سبورت 2",
+        "أون تايم سبورتس 2",
+        "اون تايم سبورت 2",
+        "اون تايم سبورتس 2"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11861",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "abu_dhabi_sports_1": {
+      "canonical_name": "Abu Dhabi Sports 1 HD",
+      "arabic_name": "أبوظبي الرياضية 1",
+      "aliases": [
+        "Abu Dhabi Sports 1",
+        "Abu Dhabi Sports 1 HD",
+        "AD Sports 1",
+        "AD Sports 1 HD",
+        "أبوظبي الرياضية 1",
+        "أبو ظبي الرياضية 1",
+        "ابوظبي الرياضية 1",
+        "ابو ظبي الرياضية 1"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11411",
+          "polarity": "H",
+          "symbol_rate": "30000",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "11804",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "abu_dhabi_sports_2": {
+      "canonical_name": "Abu Dhabi Sports 2 HD",
+      "arabic_name": "أبوظبي الرياضية 2",
+      "aliases": [
+        "Abu Dhabi Sports 2",
+        "Abu Dhabi Sports 2 HD",
+        "AD Sports 2",
+        "AD Sports 2 HD",
+        "أبوظبي الرياضية 2",
+        "أبو ظبي الرياضية 2",
+        "ابوظبي الرياضية 2",
+        "ابو ظبي الرياضية 2"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11411",
+          "polarity": "H",
+          "symbol_rate": "30000",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "11804",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "al_riyadiya_1": {
+      "canonical_name": "KSA Sports 1 HD",
+      "arabic_name": "السعودية الرياضية 1",
+      "aliases": [
+        "Al Riyadiya",
+        "Al Riyadiya 1",
+        "Al Riyadiya 1 HD",
+        "KSA Sports 1",
+        "KSA Sports 1 HD",
+        "Saudi Sports 1",
+        "السعودية الرياضية 1",
+        "الرياضية السعودية 1",
+        "القناة الرياضية السعودية 1"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "12284",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12149",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "al_kass_1": {
+      "canonical_name": "Al Kass 1 HD",
+      "arabic_name": "الكأس 1",
+      "aliases": [
+        "Al Kass 1",
+        "Al Kass 1 HD",
+        "Alkass One",
+        "Alkass 1",
+        "Alkass 1 HD",
+        "الكأس 1",
+        "الكاس 1",
+        "قنوات الكأس 1"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11919",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "25.5°e",
+          "satellite": "Es'hail 2",
+          "frequency": "10770",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12245",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "dubai_sports_1": {
+      "canonical_name": "Dubai Sports 1 HD",
+      "arabic_name": "دبي الرياضية 1",
+      "aliases": [
+        "Dubai Sports 1",
+        "Dubai Sports 1 HD",
+        "دبي الرياضية 1",
+        "دبي الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11785",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12130",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "sharjah_sports": {
+      "canonical_name": "Sharjah Sports HD",
+      "arabic_name": "الشارقة الرياضية",
+      "aliases": [
+        "Sharjah Sports",
+        "Sharjah Sports HD",
+        "الشارقة الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11012",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "arryadia": {
+      "canonical_name": "Arryadia HD",
+      "arabic_name": "الرياضية المغربية",
+      "aliases": [
+        "Arryadia",
+        "Arryadia HD",
+        "Arryadia TNT",
+        "الرياضية المغربية",
+        "المغربية الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11474",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "13.0°e",
+          "satellite": "Hot Bird 13G",
+          "frequency": "10873",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "bein_sports_fta": {
+      "canonical_name": "beIN Sports HD (FTA)",
+      "arabic_name": "بي إن سبورتس المفتوحة",
+      "aliases": [
+        "beIN Sports FTA",
+        "beIN Sports Open",
+        "beIN Sports HD",
+        "بي إن سبورتس المفتوحة",
+        "بي ان سبورتس المفتوحة",
+        "بي إن سبورت المفتوحة"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11054",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "25.5°e",
+          "satellite": "Es'hail 2",
+          "frequency": "10850",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "bein_sports_1": {
+      "canonical_name": "beIN Sports 1 HD",
+      "arabic_name": "بي إن سبورتس 1",
+      "aliases": [
+        "beIN Sports 1",
+        "beIN Sports 1 HD",
+        "beIN Sports HD 1",
+        "beIN Sports MENA 1 HD",
+        "بي إن سبورتس 1",
+        "بي ان سبورتس 1",
+        "بي إن سبورت 1",
+        "بي ان سبورت 1"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11013",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "Irdeto 2",
+          "fta": false,
+          "quality": "HD"
+        },
+        {
+          "position": "25.5°e",
+          "satellite": "Es'hail 2",
+          "frequency": "10810",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "Irdeto 2",
+          "fta": false,
+          "quality": "HD"
+        }
+      ]
+    },
+    "bein_sports_2": {
+      "canonical_name": "beIN Sports 2 HD",
+      "arabic_name": "بي إن سبورتس 2",
+      "aliases": [
+        "beIN Sports 2",
+        "beIN Sports 2 HD",
+        "beIN Sports HD 2",
+        "beIN Sports MENA 2 HD",
+        "بي إن سبورتس 2",
+        "بي ان سبورتس 2",
+        "بي إن سبورت 2",
+        "بي ان سبورت 2"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11013",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "Irdeto 2",
+          "fta": false,
+          "quality": "HD"
+        },
+        {
+          "position": "25.5°e",
+          "satellite": "Es'hail 2",
+          "frequency": "10810",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "Irdeto 2",
+          "fta": false,
+          "quality": "HD"
+        }
+      ]
+    },
+    "thmanyah_sports": {
+      "canonical_name": "Thmanyah Sports HD",
+      "arabic_name": "ثمانية الرياضية",
+      "aliases": [
+        "Thmanyah 1 HD",
+        "Thmanyah 2 HD",
+        "Thmanyah 3 HD",
+        "Thmanyah Sports",
+        "ثمانية 1",
+        "ثمانية 2",
+        "ثمانية 3",
+        "ثمانية الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "11919",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12015",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HEVC"
+        }
+      ]
+    },
+    "kuwait_sports": {
+      "canonical_name": "Kuwait Sports HD",
+      "arabic_name": "الكويت الرياضية",
+      "aliases": [
+        "Kuwait Sports",
+        "Kuwait Sports HD",
+        "KTV Sport",
+        "الكويت الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11054",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12523",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "oman_sports": {
+      "canonical_name": "Oman Sports HD",
+      "arabic_name": "عمان الرياضية",
+      "aliases": [
+        "Oman Sports",
+        "Oman Sports HD",
+        "عمان الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "12111",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12456",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "3/4",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "jordan_sport": {
+      "canonical_name": "Jordan Sport HD",
+      "arabic_name": "الأردن الرياضية",
+      "aliases": [
+        "Jordan Sport",
+        "Jordan Sport HD",
+        "الأردن الرياضية",
+        "الاردن الرياضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11958",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        },
+        {
+          "position": "26.0°e",
+          "satellite": "Badr 8",
+          "frequency": "12054",
+          "polarity": "V",
+          "symbol_rate": "27500",
+          "fec": "5/6",
+          "encryption": "FTA",
+          "fta": true,
+          "quality": "HD"
+        }
+      ]
+    },
+    "entv_algeria": {
+      "canonical_name": "Programme National (ENTV)",
+      "arabic_name": "الجزائرية الأرضية",
+      "aliases": [
+        "ENTV",
+        "Programme National",
+        "Algeria Ground",
+        "الجزائرية الأرضية",
+        "الجزائرية الارضية"
+      ],
+      "transponders": [
+        {
+          "position": "7.0°w",
+          "satellite": "Nilesat",
+          "frequency": "11680",
+          "polarity": "H",
+          "symbol_rate": "27500",
+          "fec": "2/3",
+          "encryption": "FTA (BISS)",
+          "fta": false,
+          "quality": "HD"
+        }
+      ]
+    }
+  }
+}
